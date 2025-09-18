@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donate • The Bedtime Scientist</title>
+  <meta name="description" content="Support ad-free episodes and new stories.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  
+  <meta property="og:site_name" content="The Bedtime Scientist">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta property="og:title" content="Donate • The Bedtime Scientist">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>The Bedtime Scientist</span></a>
+    <nav class="nav">
+      <a href="episodes.html">Episodes</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+      <a aria-current="page" href="donate.html">Donate</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Donate</h1>
+    <p>Thanks for supporting calm, ad-free science at bedtime.</p>
+    <div class="grid-3">
+      <article class="card">
+        <h3>Stripe</h3>
+        <p><a class="btn" href="https://buy.stripe.com/YOUR_CHECKOUT_LINK" target="_blank" rel="noopener">One-time or monthly</a></p>
+      </article>
+      <article class="card">
+        <h3>PayPal</h3>
+        <p><a class="btn" href="https://www.paypal.com/donate/?hosted_button_id=YOUR_BUTTON_ID" target="_blank" rel="noopener">Donate on PayPal</a></p>
+      </article>
+      <article class="card">
+        <h3>Buy Me a Coffee</h3>
+        <p><a class="btn" href="https://www.buymeacoffee.com/YOUR_HANDLE" target="_blank" rel="noopener">Buy a cocoa</a></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer container"><p>&copy; <span id="year"></span> The Bedtime Scientist</p></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

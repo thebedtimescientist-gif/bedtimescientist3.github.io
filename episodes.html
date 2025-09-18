@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Episodes • The Bedtime Scientist</title>
+  <meta name="description" content="All Bedtime Scientist episodes with search and transcripts.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  
+  <meta property="og:site_name" content="The Bedtime Scientist">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta property="og:title" content="Episodes • The Bedtime Scientist">
+  <meta property="og:description" content="Browse all episodes, summaries, and transcripts.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>The Bedtime Scientist</span></a>
+    <nav class="nav">
+      <a aria-current="page" href="episodes.html">Episodes</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html">Donate</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Episodes</h1>
+    <label for="q" class="label">Search</label>
+    <input id="q" class="search" type="search" placeholder="Try axolotl, whales, moon" autocomplete="off">
+    <div id="episodes" class="episode-list" aria-live="polite" aria-busy="true"></div>
+  </main>
+
+  <footer class="site-footer container"><p>&copy; <span id="year"></span> The Bedtime Scientist</p></footer>
+  <script src="js/site.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

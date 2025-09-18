@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title id="pageTitle">Episode • The Bedtime Scientist</title>
+  <meta name="description" content="Play a Bedtime Scientist episode with full transcript.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  
+  <meta property="og:site_name" content="The Bedtime Scientist">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta property="og:title" content="Episode • The Bedtime Scientist">
+  <meta property="og:description" content="Listen with transcript.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>The Bedtime Scientist</span></a>
+    <nav class="nav">
+      <a href="episodes.html">Episodes</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html">Donate</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1 id="title">Loading…</h1>
+      <p class="meta" id="meta"></p>
+      <audio id="player" controls preload="none" class="player"></audio>
+      <p id="summary"></p>
+      <div id="transcript" class="prose"></div>
+      <p id="links" class="links"></p>
+      <p class="more"><a href="episodes.html">← Back to all episodes</a></p>
+    </article>
+
+    <section class="card">
+      <h2>Discuss this episode</h2>
+      <script src="https://giscus.app/client.js"
+        data-repo="YOUR_GITHUB_USERNAME/YOUR_DISCUSSIONS_REPO"
+        data-repo-id="YOUR_REPO_ID"
+        data-category="General"
+        data-category-id="YOUR_CATEGORY_ID"
+        data-mapping="pathname"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="dark"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+      </script>
+      <noscript>Please enable JavaScript to view the comments.</noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer container"><p>&copy; <span id="year"></span> The Bedtime Scientist</p></footer>
+  <script src="js/site.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

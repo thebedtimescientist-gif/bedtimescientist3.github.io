@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop • The Bedtime Scientist</title>
+  <meta name="description" content="Books, printables, and merch.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  
+  <meta property="og:site_name" content="The Bedtime Scientist">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta property="og:title" content="Shop • The Bedtime Scientist">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>The Bedtime Scientist</span></a>
+    <nav class="nav">
+      <a href="episodes.html">Episodes</a>
+      <a href="about.html">About</a>
+      <a aria-current="page" href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html">Donate</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Shop</h1>
+    <p class="muted">Early catalog. More items soon.</p>
+    <section class="grid-3">
+      <article class="card product">
+        <img src="assets/book-placeholder.webp" alt="" width="640" height="400" loading="lazy">
+        <h3>Bedtime Scientist: Volume 1 (eBook)</h3>
+        <p>Favorite stories adapted for cozy reading time.</p>
+        <a class="btn" href="https://gumroad.com/l/YOUR_PRODUCT" target="_blank" rel="noopener">Buy on Gumroad</a>
+      </article>
+      <article class="card product">
+        <img src="assets/printables-placeholder.webp" alt="" width="640" height="400" loading="lazy">
+        <h3>Printable Activity Pack</h3>
+        <p>Coloring pages and mini experiments.</p>
+        <a class="btn" href="https://gumroad.com/l/YOUR_PRODUCT_2" target="_blank" rel="noopener">Buy on Gumroad</a>
+      </article>
+      <article class="card product">
+        <img src="assets/stickers-placeholder.webp" alt="" width="640" height="400" loading="lazy">
+        <h3>Sticker Pack</h3>
+        <p>Glowing stars, whales, and axolotl smiles.</p>
+        <a class="btn" href="https://gumroad.com/l/YOUR_PRODUCT_3" target="_blank" rel="noopener">Buy on Gumroad</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer container"><p>&copy; <span id="year"></span> The Bedtime Scientist</p></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

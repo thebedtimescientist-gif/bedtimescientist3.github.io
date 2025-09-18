@@ -1,0 +1,14 @@
+[
+  {
+    "id": "welcome-sample",
+    "title": "Welcome to The Bedtime Scientist",
+    "date": "2025-09-15",
+    "duration": "2:00",
+    "summary": "This is a placeholder until your RSS job runs.",
+    "content": "<p>When you set FEED_URL and run the Action, real episodes will appear here.</p>",
+    "links": {
+      "web": "https://www.buzzsprout.com/2532225",
+      "audio": ""
+    }
+  }
+]

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Bedtime Scientist</title>
+  <meta name="description" content="Calm, factual bedtime science stories to help kids wind down.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/logo.svg" as="image" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+  
+  <meta property="og:site_name" content="The Bedtime Scientist">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta property="og:title" content="The Bedtime Scientist">
+  <meta property="og:description" content="Gentle science stories for bedtime.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700;900&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>The Bedtime Scientist</span></a>
+    <nav class="nav">
+      <a href="episodes.html">Episodes</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+      <a href="contact.html">Contact</a>
+      <a href="donate.html">Donate</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1 class="font-serif">Learn softly. Sleep soundly.</h1>
+        <p>Real-voice bedtime science stories. Calm, curious, screen-light friendly.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://open.spotify.com/show/19OGUgj5fUia0vGCXiFk7Q" target="_blank" rel="noopener">Spotify</a>
+          <a class="btn outline" href="https://podcasts.apple.com/podcast/id1836539554" target="_blank" rel="noopener">Apple</a>
+          <a class="btn outline" href="https://www.buzzsprout.com/2532225/free_share_page" target="_blank" rel="noopener">All platforms</a>
+        </div>
+      </div>
+      <aside class="card">
+        <h2>Latest episodes</h2>
+        <div id="latestEpisodes" class="episode-list" aria-live="polite"></div>
+        <p class="more"><a href="episodes.html">Browse all</a></p>
+      </aside>
+    </section>
+
+    <section class="grid-3">
+      <article class="card">
+        <h3>Newsletter</h3>
+        <p>Short updates, new episodes, and activity sheets.</p>
+        <form class="stack" action="https://buttondown.email/api/emails/subscribe" method="post" target="_blank">
+          <input type="email" name="email" placeholder="Your email" required>
+          <input type="hidden" name="username" value="YOUR_BUTTONDOWN_USERNAME">
+          <button class="btn" type="submit">Subscribe</button>
+        </form>
+      </article>
+      <article class="card">
+        <h3>Community</h3>
+        <p>Discuss episodes, suggest topics, and share wins.</p>
+        <p><a class="btn outline" href="blog.html">Visit updates & comments</a></p>
+      </article>
+      <article class="card">
+        <h3>Books & Projects</h3>
+        <p>Early peeks at picture books and classroom kits.</p>
+        <p><a class="btn outline" href="shop.html">Shop</a></p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Featured video</h2>
+      <div class="video-wrap">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed?listType=playlist&list=YOUR_YOUTUBE_PLAYLIST_ID"
+          title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container"><p>&copy; <span id="year"></span> The Bedtime Scientist</p></footer>
+  <script src="js/site.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
